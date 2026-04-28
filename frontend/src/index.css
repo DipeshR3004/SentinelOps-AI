@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #0b0c10;
+  --color-obsidian-light: #1f2833;
+  --color-neon-cyan: #66fcf1;
+  --color-neon-teal: #45a29e;
+  --color-text-main: #c5c6c7;
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--color-obsidian)] text-[var(--color-text-main)] font-sans antialiased;
+  }
+}
+
+.glass-panel {
+  @apply bg-white/5 backdrop-blur-md border border-white/10 shadow-xl rounded-xl;
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-[var(--color-neon-cyan)] to-[var(--color-neon-teal)];
+}
